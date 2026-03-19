@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bible Verse Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>📖 Bible Verse Explorer</h1>
+  </header>
+
+  <main class="main">
+    <section class="controls">
+      <div class="control-row">
+        <label for="filterText">Filter verses:</label>
+        <input id="filterText" placeholder="Type to filter by text" autocomplete="off" />
+      </div>
+      <div class="info-row">
+        <span id="status" class="status">Ready.</span>
+      </div>
+    </section>
+
+    <section id="results" class="results" aria-live="polite">
+
+    </section>
+
+    <div id="spinner" class="spinner hidden" aria-hidden="true" role="status" aria-live="polite">
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <span class="sr-only">Loading...</span>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="https://bible-api.com" target="_blank" rel="noopener">Bible API</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
